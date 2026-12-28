@@ -1,3 +1,10 @@
 [build]
   command = "node build.mjs"
   publish = "public"
+
+# Paneles privados: que no los indexe ningún buscador
+[[headers]]
+  for = "/admin/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
+    Cache-Control = "no-store"

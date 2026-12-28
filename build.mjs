@@ -383,7 +383,7 @@ ${body(link, R)}
       </div>
     </div>
     <div class="footer-legal">
-      <span>© <span data-anio>2026</span> ${SITE.nombre}</span>${PREVIEW ? ` · <a href="${R}admin/analisis/index.html" style="color:inherit">Panel de análisis (ejemplo)</a>` : ""}
+      <span>© <span data-anio>2026</span> ${SITE.nombre}</span>
       <span>Arquitectura comercial, corporativa y experiencias de marca · Mendoza</span>
       <span class="credito">Creado por <a href="https://demm.com.ar" target="_blank" rel="noopener">demm.com.ar</a></span>
     </div>
@@ -1188,7 +1188,7 @@ writeFileSync(join(OUT, "404.html"), layout(page404).replaceAll('href="./', 'hre
 // SEO técnico
 writeFileSync(join(OUT, "sitemap.xml"),
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${pages.map(p => `  <url><loc>${SITE.dominio}/${p.route}</loc></url>`).join("\n")}\n</urlset>\n`);
-writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE.dominio}/sitemap.xml\n`);
+writeFileSync(join(OUT, "robots.txt"), `User-agent: *\nAllow: /\nDisallow: /admin/\nSitemap: ${SITE.dominio}/sitemap.xml\n`);
 }
 
 console.log(`✓ ${pages.length + 1} páginas generadas en ${OUT}/`);
