@@ -947,3 +947,5 @@ a.celda:hover .celda-num { color: var(--tierra); transform: translateY(-6px) rot
 .consent .consent-si { background: var(--borgona); color: var(--amarillo); }
 .con-intro .consent { display: none; }
 @media (max-width: 760px) { .consent { right: 16px; max-width: none; bottom: 84px; } }
+.footer-legal .credito a { color: var(--amarillo); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.footer-legal .credito a:hover { color: var(--tierra); }
